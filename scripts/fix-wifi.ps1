@@ -106,5 +106,6 @@ if ($DriverInf) {
 }
 
 if (-not $NoReboot) {
-    Write-Host 'Restart the machine to let Windows rediscover the adapter.'
+    Write-Host 'Restarting the machine now so Windows can rediscover the adapter...'
+    Restart-Computer -Force
 }

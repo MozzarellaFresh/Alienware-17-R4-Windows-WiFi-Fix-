@@ -51,7 +51,7 @@ The script will:
 - remove the currently detected wireless device from Device Manager
 - optionally back up and rename stale Wi-Fi driver packages in the INF folder
 - optionally install a driver package from a local INF file
-- remind you to reboot so Windows can rediscover the adapter
+- reboot the machine automatically by default so Windows can rediscover the adapter (use -NoReboot to skip the restart)
 
 ## Notes
 
